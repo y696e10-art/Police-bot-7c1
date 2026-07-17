@@ -9,6 +9,4 @@ client.once('ready', () => {
 });
 
 client.login(process.env.TOKEN);
-//ترقية
-العضو: @Member
-الرتبة: رقيب 
+ 
