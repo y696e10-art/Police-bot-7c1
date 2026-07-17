@@ -1,6 +1,7 @@
 {
-  "name": "police-bot",
+  "name": "police-bot-7c1",
   "version": "1.0.0",
+  "description": "Discord Police Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
